@@ -1,0 +1,10 @@
+venv/
+*.pkl
+*.pickle
+*.joblib
+catboost_info/
+models_production/
+models_ultimate/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
